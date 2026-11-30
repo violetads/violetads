@@ -1,5 +1,8 @@
-## Hi there 👋
-
+Create the app with npx create-expo-app@latest violetads-store --template blank, then cd violetads-store.
+Run npx expo install react-native-safe-area-context expo-status-bar.
+Copy App.js and the src folder from the zip into the new folder, replacing the default App.js.
+Run npx expo start and scan the QR code with the Expo Go app to test it.
+Create an empty repository on github.com, then run git init, git add ., git commit -m "first version", git remote add origin <your-repo-url> and git push -u origin main.
 <!--
 **violetads/violetads** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
